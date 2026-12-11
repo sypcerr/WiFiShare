@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.sypcer.WiFiShare</id>
+  <name>WiFiShare</name>
+  <summary>Manage your Wi-Fi hotspot</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description><p>Share your Linux internet connection using a password-protected Wi-Fi hotspot. Manage connected devices and control automatic sleep from one native desktop interface.</p></description>
+  <developer id="github.com/sypcerr"><name>sypcerr</name></developer>
+  <content_rating type="oars-1.1"/>
+  <launchable type="desktop-id">io.sypcer.WiFiShare.desktop</launchable>
+  <url type="homepage">https://github.com/sypcerr/wifishare</url>
+  <url type="bugtracker">https://github.com/sypcerr/wifishare/issues</url>
+</component>

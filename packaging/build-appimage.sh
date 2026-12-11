@@ -10,6 +10,10 @@ app="$work/WiFiShare.AppDir"
 mkdir -p "$app/usr/share/wifishare" dist
 cp src/*.py "$app/usr/share/wifishare/"
 cp packaging/io.sypcer.WiFiShare.svg "$app/"
+cp packaging/io.sypcer.WiFiShare.png "$app/"
+ln -s io.sypcer.WiFiShare.png "$app/.DirIcon"
+mkdir -p "$app/usr/share/metainfo"
+cp packaging/io.sypcer.WiFiShare.appdata.xml "$app/usr/share/metainfo/"
 cat > "$app/io.sypcer.WiFiShare.desktop" <<'DESKTOP'
 [Desktop Entry]
 Type=Application
@@ -19,6 +23,8 @@ Icon=io.sypcer.WiFiShare
 Terminal=false
 Categories=Network;
 DESKTOP
+mkdir -p "$app/usr/share/applications"
+cp "$app/io.sypcer.WiFiShare.desktop" "$app/usr/share/applications/"
 cat > "$app/AppRun" <<'RUN'
 #!/bin/sh
 set -eu
