@@ -2,7 +2,7 @@
 
 **Turn your Linux PC into a Wi-Fi hotspot — with a native desktop app.**
 
-Share your internet connection, manage connected devices and keep your PC awake.
+Share your internet connection, manage connected devices and more.
 
 [Download WiFiShare](https://github.com/sypcerr/wifishare/releases/latest) · [Report a problem](https://github.com/sypcerr/wifishare/issues)
 
